@@ -348,3 +348,27 @@ body {
 .gh-podcast-service-list + .gh-archive {
     margin-top: clamp(6.4rem, 4.09vw + 4.76rem, 10rem);
 }
+
+/* Dark mode support - inherits from device settings */
+@media (prefers-color-scheme: dark) {
+    body {
+        background-color: #ffffff;
+    }
+
+    /* Set white background for images in dark mode for PNG transparency */
+    img {
+        background-color: #ffffff;
+    }
+
+    /* Ensure images in figure elements also have white background */
+    figure img {
+        background-color: #ffffff;
+    }
+
+    /* Specific image containers */
+    .gh-list-item-image img,
+    .gh-article-image img,
+    .gh-archive-image img {
+        background-color: #ffffff;
+    }
+}
